@@ -5,10 +5,6 @@
 
 package polimorfismo.ejercicio1;
 
-import polimorfismo.ejercicio1.Rectangulo;
-import polimorfismo.ejercicio1.Figura;
-import polimorfismo.ejercicio1.Circulo;
-
 public class MainEjercicio1 {
     public static void main(String[] args) {
         System.out.println("--- Ejercicio 1: Figuras ---");

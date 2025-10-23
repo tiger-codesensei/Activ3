@@ -5,8 +5,6 @@
 
 package polimorfismo.ejercicio3;
 
-import polimorfismo.ejercicio3.Animal;
-
 public class Perro extends Animal {
     @Override
     public void hacerSonido() {

@@ -5,8 +5,6 @@
 
 package polimorfismo.ejercicio1;
 
-import polimorfismo.ejercicio1.Figura;
-
 public class Rectangulo extends Figura {
     private double ancho = 4.0;
     private double alto = 6.0;

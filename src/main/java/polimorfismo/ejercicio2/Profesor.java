@@ -2,10 +2,7 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
-
 package polimorfismo.ejercicio2;
-
-import polimorfismo.ejercicio2.Persona;
 
 public class Profesor extends Persona {
     @Override
